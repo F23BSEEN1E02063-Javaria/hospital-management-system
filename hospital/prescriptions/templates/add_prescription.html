@@ -1,0 +1,15 @@
+<h2>Add Prescription</h2>
+
+<p>Patient: {{ appointment.patient.user.username }}</p>
+<p>Doctor: {{ appointment.doctor.user.username }}</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <textarea name="symptoms" placeholder="Symptoms"></textarea><br>
+    <textarea name="diagnosis" placeholder="Diagnosis"></textarea><br>
+    <textarea name="medicines" placeholder="Medicines"></textarea><br>
+    <textarea name="advice" placeholder="Advice"></textarea><br>
+
+    <button type="submit">Save Prescription</button>
+</form>

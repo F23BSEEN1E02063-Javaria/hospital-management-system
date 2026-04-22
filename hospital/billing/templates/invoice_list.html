@@ -1,0 +1,9 @@
+<h2>Invoices</h2>
+
+{% for i in invoices %}
+    <p>
+        Patient: {{ i.patient.user.username }} |
+        Total: {{ i.total_amount }} |
+        <a href="{% url 'invoice_detail' i.id %}">View</a>
+    </p>
+{% endfor %}

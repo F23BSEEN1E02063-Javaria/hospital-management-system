@@ -1,0 +1,7 @@
+<h2>Doctor Dashboard</h2>
+
+<p>Welcome: {{ request.user.username }}</p>
+<p>Role: {{ request.user.role }}</p>
+
+<a href="{% url 'doctor_profile' %}">My Profile</a><br>
+<a href="{% url 'logout' %}">Logout</a>

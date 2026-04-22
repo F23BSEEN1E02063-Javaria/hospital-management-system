@@ -1,0 +1,16 @@
+<h2>Doctor Profile</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <p>Username: {{ doctor.user.username }}</p>
+
+    <input type="text" name="specialization" value="{{ doctor.specialization }}"><br>
+    <input type="text" name="phone" value="{{ doctor.phone }}"><br>
+    <input type="number" name="experience_years" value="{{ doctor.experience_years }}"><br>
+
+    <input type="time" name="available_from" value="{{ doctor.available_from }}"><br>
+    <input type="time" name="available_to" value="{{ doctor.available_to }}"><br>
+
+    <button type="submit">Update</button>
+</form>

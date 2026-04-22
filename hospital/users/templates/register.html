@@ -1,0 +1,34 @@
+{% extends 'base_auth.html' %}
+
+{% block content %}
+
+<div class="auth-card">
+
+    <h3 class="text-center">📝 Register</h3>
+    <p class="text-center">Create your account</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="text" name="username" class="form-control mt-2" placeholder="Username">
+
+        <input type="email" name="email" class="form-control mt-2" placeholder="Email">
+
+        <input type="password" name="password" class="form-control mt-2" placeholder="Password">
+
+        <select name="role" class="form-control mt-2">
+            <option value="patient">Patient</option>
+            <option value="doctor">Doctor</option>
+        </select>
+
+        <button class="btn btn-custom mt-4">Register</button>
+    </form>
+
+    <p class="text-center mt-3">
+        Already have account?
+        <a href="/login/">Login</a>
+    </p>
+
+</div>
+
+{% endblock %}

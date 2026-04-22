@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- TOP HEADER -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 px-3">
+    <a class="navbar-brand" href="#">🏥 HMS Dashboard</a>
+
+    <div class="ms-auto d-flex gap-2">
+
+        <a href="/profile/" class="btn btn-outline-light btn-sm">
+            👤 Profile
+        </a>
+
+        <a href="/api/users/logout/" class="btn btn-danger btn-sm">
+            🚪 Logout
+        </a>
+
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="text-center mb-4">
+        <h2>🏥 Hospital Management System</h2>
+        <p class="text-muted">Manage Doctors, Patients, Appointments, Billing & Reports</p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- DOCTORS -->
+        <div class="col-md-3">
+            <div class="card shadow p-3 text-center">
+                <h5>👨‍⚕️ Doctors</h5>
+                <a href="/api/doctors/" class="btn btn-primary btn-sm mt-2">Manage</a>
+            </div>
+        </div>
+
+        <!-- PATIENTS -->
+        <div class="col-md-3">
+            <div class="card shadow p-3 text-center">
+                <h5>🧑 Patients</h5>
+                <a href="/api/patients/" class="btn btn-success btn-sm mt-2">Manage</a>
+            </div>
+        </div>
+
+        <!-- APPOINTMENTS -->
+        <div class="col-md-3">
+            <div class="card shadow p-3 text-center">
+                <h5>📅 Appointments</h5>
+                <a href="/api/appointments/" class="btn btn-warning btn-sm mt-2">Manage</a>
+            </div>
+        </div>
+
+        <!-- BILLING -->
+        <div class="col-md-3">
+            <div class="card shadow p-3 text-center">
+                <h5>💰 Billing</h5>
+                <a href="/api/billing/" class="btn btn-danger btn-sm mt-2">Manage</a>
+            </div>
+        </div>
+
+        <!-- REPORTS -->
+        <div class="col-md-3 mt-3">
+            <div class="card shadow p-3 text-center">
+                <h5>📄 Reports</h5>
+                <a href="/api/reports/" class="btn btn-info btn-sm mt-2">Manage</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

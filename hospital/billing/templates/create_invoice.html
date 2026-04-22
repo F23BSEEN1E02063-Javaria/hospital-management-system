@@ -1,0 +1,11 @@
+<h2>Create Invoice</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="number" name="consultation_fee" placeholder="Consultation Fee"><br>
+    <input type="number" name="medicine_fee" placeholder="Medicine Fee"><br>
+    <input type="number" name="lab_fee" placeholder="Lab Fee"><br>
+
+    <button type="submit">Generate Invoice</button>
+</form>

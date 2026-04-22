@@ -1,0 +1,14 @@
+<h2>Prescriptions</h2>
+
+{% for p in prescriptions %}
+    <p>
+        Patient: {{ p.patient.user.username }} |
+        Doctor: {{ p.doctor.user.username }} <br>
+
+        Symptoms: {{ p.symptoms }} <br>
+        Diagnosis: {{ p.diagnosis }} <br>
+        Medicines: {{ p.medicines }} <br>
+        Advice: {{ p.advice }}
+    </p>
+    <hr>
+{% endfor %}

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body">
+                <h3 class="mb-3">Book Appointment</h3>
+                <form method="post">
+                    {% csrf_token %}
+                    <label>Date</label>
+                    <input class="form-control mb-2" type="date" name="date">
+
+                    <label>Time</label>
+                    <input class="form-control mb-2" type="time" name="time">
+
+                    <label>Doctor ID</label>
+                    <input class="form-control mb-3" type="number" name="doctor_id">
+
+                    <button class="btn btn-success w-100">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+<h2>Appointments</h2>
+
+{% for a in appointments %}
+    <p>
+        Patient: {{ a.patient.user.username }} |
+        Doctor: {{ a.doctor.user.username }} |
+        Date: {{ a.appointment_date }} |
+        Time: {{ a.appointment_time }} |
+        Status: {{ a.status }}
+    </p>
+{% endfor %}

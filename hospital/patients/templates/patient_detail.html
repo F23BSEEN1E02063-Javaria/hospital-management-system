@@ -1,0 +1,16 @@
+<h2>My Profile</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <p>Username: {{ patient.user.username }}</p>
+
+    <input type="number" name="age" value="{{ patient.age }}" placeholder="Age"><br>
+    <input type="text" name="phone" value="{{ patient.phone }}" placeholder="Phone"><br>
+    <textarea name="address">{{ patient.address }}</textarea><br>
+    <textarea name="medical_history">{{ patient.medical_history }}</textarea><br>
+
+    <button type="submit">Update</button>
+</form>
+
+<a href="{% url 'dashboard' %}">Back</a>

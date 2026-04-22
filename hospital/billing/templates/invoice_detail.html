@@ -1,0 +1,8 @@
+<h2>Invoice Detail</h2>
+
+<p>Patient: {{ invoice.patient.user.username }}</p>
+<p>Consultation: {{ invoice.consultation_fee }}</p>
+<p>Medicine: {{ invoice.medicine_fee }}</p>
+<p>Lab: {{ invoice.lab_fee }}</p>
+
+<h3>Total: {{ invoice.total_amount }}</h3>
